@@ -4,6 +4,7 @@
   },
   "chat.disableAIFeatures": true,
   "code-runner.showRunIconInEditorTitleMenu": false,
+  "cSpell.words": ["submatrix"],
   "editor.codeActionsOnSave": {
     "source.organizeImports": "explicit"
   },
@@ -20,8 +21,10 @@
   "java.project.outputPath": "bin",
   "java.project.referencedLibraries": ["/home/ubuntu/osu/cse2231/lib/**/*.jar"],
   "java.project.sourcePaths": ["src"],
-  "java.saveActions.cleanup": true,
   "java.test.config": {
+    "filters": {
+      "tags": ["!abstract"]
+    },
     "sourcePaths": ["test"],
     "testKind": "junit"
   },
