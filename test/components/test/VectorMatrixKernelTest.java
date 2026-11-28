@@ -3,7 +3,6 @@ package components.test;
 import static org.junit.Assert.assertEquals;
 
 import components.matrix.Matrix;
-import components.sequence.Sequence;
 import components.vector.Vector;
 
 /**
@@ -239,39 +238,6 @@ public abstract class VectorMatrixKernelTest {
 
                 assertElement(elements[i][j], elem);
             }
-        }
-    }
-
-    /**
-     * Asserts that a {@code Matrix} has the expected state.
-     *
-     * @param m
-     *            The {@code Matrix} to test.
-     * @param rows
-     *            A {@code Sequence} of the expected row-vectors of {@code m}.
-     *
-     * @requires <pre>
-     * - m is not null
-     * - rows is not null
-     * </pre>
-     * @ensures |m.rows| == |rows| and m.rows[i] == rows[i]
-     */
-    protected static void assertMatrix(final Matrix m,
-            final Sequence<Vector> rows) {
-        assert m != null : "Violation of: m is not null";
-        assert rows != null : "Violation of: rows is not null";
-
-        final int rowSize = rows.entry(0).size();
-        final int colSize = rows.length();
-
-        assertEquals(rowSize, m.rowSize());
-        assertEquals(colSize, m.colSize());
-
-        for (int i = 0; i < colSize; i++) {
-            final Vector rowE = rows.entry(i);
-            final Vector row = m.getRow(i);
-
-            assertEquals(rowE, row);
         }
     }
 
