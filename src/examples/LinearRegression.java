@@ -19,8 +19,8 @@ public final class LinearRegression {
      * Regex expression to extract 2 doubles from a comma-separated pair,
      * stripping all whitespace.
      */
-    static final String PAIR_REGEX = "^\\s*(\\d+(?:\\.\\d+)?)\\s*"
-            + ",\\s*(\\d+(?:\\.\\d+)?)\\s*$";
+    static final String PAIR_REGEX = "^\\s*(-?\\d+(?:\\.\\d+)?)\\s*"
+            + ",\\s*(-?\\d+(?:\\.\\d+)?)\\s*$";
 
     /**
      * Template String for a linear regression equation.
@@ -120,6 +120,8 @@ public final class LinearRegression {
                 // (xTxInv * xTy) = [b m]
                 final Matrix coeffs = xTxInv.copy();
                 coeffs.mul(xTy);
+
+                out.println("Final coefficients: " + coeffs.getColumn(0));
 
                 final double m = coeffs.getElement(1, 0);
                 final double b = coeffs.getElement(0, 0);
