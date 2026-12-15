@@ -34,5 +34,10 @@ replay_pid*
 *.pdf
 *tmp.html
 
+# Project file
+.classpath
+.project
+
 # Folders that will not be committed to the repo, even if private
 bin/*
+lib/*
