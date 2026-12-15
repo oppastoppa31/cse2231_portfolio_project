@@ -50,10 +50,11 @@ $$
 $$
 
 $$
-\begin{bmatrix*} x_1 \\ x_2 \\ x_3
-\end{bmatrix*}
-=
-\begin{bmatrix*} -1 \\ 3 \\ 5
+\begin{bmatrix*}
+  x_1 \\\ x_2 \\\ x_3
+\end{bmatrix*} =
+\begin{bmatrix*}
+  -1 \\\ 3 \\\ 5
 \end{bmatrix*}
 $$
 
